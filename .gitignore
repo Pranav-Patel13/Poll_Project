@@ -1,0 +1,21 @@
+# Node
+node_modules
+npm-debug.log*
+pnpm-lock.yaml
+yarn.lock
+
+# Frontend build
+Poll_Project/dist
+
+# Backend build
+server/dist
+
+# SQLite data (keep local only)
+server/data.sqlite
+server/data.sqlite-wal
+server/data.sqlite-shm
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode
